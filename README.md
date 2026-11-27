@@ -8,7 +8,15 @@ Le projet a été réalisé dans un cadre pédagogique, afin de mettre en pratiq
 
 ## Fonctionnalités
 
-En cours...
+- Système de connexion / inscription
+- Possibilité de modifier le profil
+- Visibilité sur les statistiques de l'utilisateur
+- Page de feed
+- Possibilité de publier un post
+- Possibilité de voir les posts des autres utilisateurs
+- Système d'abonnement / like
+- Mise en avant des abonnements
+- Déconnexion du site
 
 ## Stack technique
 
@@ -31,7 +39,25 @@ cd DinoWeb
 double-clic sur index.html
 ```
 ## Structure du projet
-(En cours de modification)
+```text
+DinoWeb/
+│
+├── DinoWeb/
+│   ├── html/
+│   │   ├── feed.html
+│   │   ├── profil.html
+│   ├── css/
+│   │   ├── accueil.css
+│   │   ├── feed.css
+│   │   ├── profil.css
+│   ├── js/
+│   │   ├── accueil.js
+│   │   ├── feed.js
+│   │   ├── profil.js
+│   └── accueil.html
+│
+└── README.md
+```
 
 ## Pistes d'amélioration
 
